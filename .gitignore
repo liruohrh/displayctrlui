@@ -1,0 +1,13 @@
+# Go binary
+/displayctrlui
+
+# Frontend
+web/node_modules/
+web/dist/*
+!web/dist/.gitkeep
+*.tsbuildinfo
+
+# Tools
+.playwright-cli/
+.codegraph/
+*.local.*
